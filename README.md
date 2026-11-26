@@ -4,11 +4,9 @@
 
 ## 实机预览
 
-| 马可广场 | 第三人称角色 |
-| --- | --- |
-| ![马可广场及周围建筑](previews/marco-square.webp) | ![小熊帽角色在明德广场](previews/player.webp) |
-| **南区排球场** | **图书馆室内** |
-| ![带围网的南区排球场](previews/south-courts.webp) | ![图书馆室内漫游画面](previews/library-interior.png) |
+![金明校区鸟瞰，正对图书馆与明德广场](previews/campus-overview.png)
+
+![金明校区侧向鸟瞰，展示马可广场和周边建筑](previews/campus-oblique.png)
 
 ## 打开地图
 
